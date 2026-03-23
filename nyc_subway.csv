@@ -1,0 +1,15 @@
+Scene,Status,Depth,PM,AQI
+1,Walk to Station,0,3,Good
+2,Descending…,0,3,Good
+3,Platform Lv.1,1,28,Moderate
+4,Boarding Train 1…,1,28,Moderate
+5,On Train 1,1,8,Good
+6,Exit train…,1,8,Good
+7,Walk to Platform Lv.2,1,24,Moderate
+8,Descending…,2,24,Moderate
+9,Platform Lv.2,2,41,Unhealthy for Sensitive Individuals
+10,Boarding Train 2...,2,41,Unhealthy for Sensitive Individuals
+11,On Train 2,2,24,Moderate
+12,Exit train…,2,24,Moderate
+13,Ascending…,2,24,Moderate
+14,The Surface,0,1,Good
